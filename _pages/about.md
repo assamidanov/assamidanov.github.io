@@ -25,11 +25,17 @@ I received my PhD in Economics from Claremont Graduate University in 2024.
   <p class="paper-summary">Adolescent mental health care often depends on parental time. Using a staggered difference-in-differences design and two national surveys, we find that state paid sick leave mandates <strong>increased adolescents' receipt of mental health care by 3.0 percentage points (16.4 percent)</strong>, while self-reported depressive symptoms declined. Parents' care-coordination time rose with no reduction in work hours or employment, pointing to parents' time, rather than income, as the mechanism.</p>
 </div>
 
-<div class="section-label">Forthcoming Publication</div>
+<div class="section-label">Forthcoming Publications</div>
 
 <div class="paper">
   <p class="paper-title">California's Medi-Cal Expansion to Undocumented Adults Was Associated with Greater Primary Care Participation</p>
   <p class="paper-meta"><span class="status">Forthcoming</span> <span class="venue">Health Affairs</span>, December 2026</p>
   <p class="paper-authors"><strong>Anwar Assamidanov</strong>, Jordan Herring, Cesar Vargas Nunez, and Arturo Vargas Bustamante</p>
   <p class="paper-summary">California extended full-scope Medi-Cal to income-eligible undocumented adults ages 50 and older in 2022 and ages 26 to 49 in 2024. We study whether these expansions drew more primary care physicians into Medi-Cal.</p>
+</div>
+
+<div class="paper">
+  <p class="paper-title">Variation in Adult Vision Benefit Transparency Across Medicaid Managed Care</p>
+  <p class="paper-meta"><span class="status">Forthcoming</span> <span class="venue">American Journal of Managed Care</span>, June 2027</p>
+  <p class="paper-authors"><strong>Anwar Assamidanov</strong>, Tiffany Hsieh, Nimi Patel, Cinthia De Leon, Melissa McInerney, Michel H. Boudreaux, and Brandy J. Lipton</p>
 </div>
