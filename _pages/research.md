@@ -8,8 +8,8 @@ author_profile: true
 <div class="section-label">Publications</div>
 
 <div class="paper">
-  <p class="paper-title">California's Medi-Cal Expansion to Undocumented Adults Was Associated with Greater Primary Care Participation</p>
-  <p class="paper-meta"><span class="status">Forthcoming</span> <span class="venue">Health Affairs</span>, December 2026</p>
+  <p class="paper-title"><a href="https://doi.org/10.1377/hlthaff.2026.00945">California's Medi-Cal Expansion to Undocumented Adults Was Associated with Greater Primary Care Physician Participation</a></p>
+  <p class="paper-meta"><span class="venue">Health Affairs</span> 45(12): 1406&ndash;1414, December 2026 <a href="https://doi.org/10.1377/hlthaff.2026.00945">Article</a></p>
   <p class="paper-authors"><strong>Assamidanov A</strong>, Herring J, Vargas Nunez C, Vargas Bustamante A</p>
 </div>
 
