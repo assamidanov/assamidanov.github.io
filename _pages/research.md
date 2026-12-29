@@ -23,7 +23,7 @@ author_profile: true
 
 <div class="paper">
   <p class="paper-title"><a href="https://assamidanov.github.io/files/PSL_Child_Health.pdf">When Parents Can Spare Time: Paid Sick Leave and Adolescent Mental Health</a></p>
-  <p class="paper-meta"><span class="status jmp">Job market paper</span> <span class="status">Under review</span> <a href="https://assamidanov.github.io/files/PSL_Child_Health.pdf">PDF</a> · <a href="https://papers.ssrn.com/abstract=6332078">SSRN</a></p>
+  <p class="paper-meta"><span class="status jmp">Job market paper</span> <a href="https://assamidanov.github.io/files/PSL_Child_Health.pdf">PDF</a> · <a href="https://papers.ssrn.com/abstract=6332078">SSRN</a></p>
   <p class="paper-authors"><strong>Assamidanov A</strong>, Khalid S</p>
 </div>
 
