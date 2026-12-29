@@ -29,7 +29,7 @@ author_profile: true
 
 <div class="paper wp">
   <p class="paper-title">State Medicaid Audio-Only Telehealth Coverage and Substance Use Disorder Treatment Admissions: A Difference-in-Differences Analysis</p>
-  <p class="paper-meta"><span class="status">Revise and resubmit</span></p>
+  <p class="paper-meta"><span class="status">Revise and resubmit, <em>Substance Use &amp; Misuse</em></span></p>
   <p class="paper-authors"><strong>Assamidanov A</strong>, Masoumirad M</p>
 </div>
 
