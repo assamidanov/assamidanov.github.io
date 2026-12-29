@@ -34,15 +34,15 @@ author_profile: true
 </div>
 
 <div class="paper wp">
-  <p class="paper-title"><a href="https://assamidanov.github.io/files/PRAMS_Dental_Benefits.pdf">Impact of Medicaid Pregnancy Dental Benefits on Prenatal Dental Utilization and Birth Outcomes</a></p>
-  <p class="paper-meta"><span class="status">Under review</span> <a href="https://assamidanov.github.io/files/PRAMS_Dental_Benefits.pdf">PDF</a> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6244138">SSRN</a></p>
-  <p class="paper-authors"><strong>Assamidanov A</strong>, Qian X, Bruckner T, Steenland M, Manski R, Lipton B</p>
+  <p class="paper-title">Adult Hearing Health Care Coverage in Medicaid Managed Care</p>
+  <p class="paper-meta"><span class="status">Revise and resubmit, <em>JAMA Network Open</em></span></p>
+  <p class="paper-authors"><strong>Assamidanov A</strong>, Loi NN, Tonti L, Pita M, Sandhu HK, Arnold ML, Pesko MF, Lipton B</p>
 </div>
 
 <div class="paper wp">
-  <p class="paper-title">Adult Hearing Health Care Coverage in Medicaid Managed Care Enrollee Handbooks</p>
-  <p class="paper-meta"><span class="status">Under review</span></p>
-  <p class="paper-authors"><strong>Assamidanov A</strong>, Loi NN, Tonti L, Pita M, Sandhu HK, Arnold ML, Pesko MF, Lipton B</p>
+  <p class="paper-title"><a href="https://assamidanov.github.io/files/PRAMS_Dental_Benefits.pdf">Impact of Medicaid Pregnancy Dental Benefits on Prenatal Dental Utilization and Birth Outcomes</a></p>
+  <p class="paper-meta"><span class="status">Under review</span> <a href="https://assamidanov.github.io/files/PRAMS_Dental_Benefits.pdf">PDF</a> · <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6244138">SSRN</a></p>
+  <p class="paper-authors"><strong>Assamidanov A</strong>, Qian X, Bruckner T, Steenland M, Manski R, Lipton B</p>
 </div>
 
 <div class="paper wp">
